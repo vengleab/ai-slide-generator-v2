@@ -1,0 +1,5 @@
+{
+  "name": "AI Slide Generator",
+  "description": "An application that uses AI to generate presentation content on any topic and displays it in a sleek, slide-by-slide viewer.",
+  "requestFramePermissions": []
+}
